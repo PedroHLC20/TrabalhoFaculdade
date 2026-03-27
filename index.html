@@ -1,0 +1,66 @@
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Pedro Fernandez | Início</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="menu-toggle" id="mobile-menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <ul class="nav-list">
+    <li><a href="index.html" class="active">Início</a></li>
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="portfolio.html">Portfólio</a></li>
+    <li><a href="novidades.html">Novidades</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>Pedro Fernandez</h1>
+  <p>Estudante de Ciencias da computação</p>
+</header>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navList = document.querySelector('.nav-list');
+
+    if (mobileMenu && navList) {
+      mobileMenu.addEventListener('click', () => {
+        navList.classList.toggle('active');
+        mobileMenu.classList.toggle('toggle');
+      });
+    }
+  });
+</script>
+
+<section class="container">
+  <h2>Bem-vindo meu site</h2>
+  <p>Meu nome é Pedro Henrique faço faculdade na universidade veiga de almeida</p>
+  
+  <div class="info-grid">
+    <div class="card">
+      <h3>Início</h3>
+      <p>Início da faculdade: 2026</p>
+    </div>
+    <div class="card">
+      <h3>Término</h3>
+      <p>Termino: 2030</p>
+    </div>
+  </div>
+
+  
+</section>
+
+<footer>
+  <p>© 2026 -Pedro</p>
+</footer>
+
+</body>
+</html>

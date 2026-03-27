@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Novidades</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="menu-toggle" id="mobile-menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <ul class="nav-list">
+    <li><a href="index.html">Início</a></li>
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="portfolio.html">Portfólio</a></li>
+    <li><a href="novidades.html" class="active">Novidades</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>Pedro Fernandez</h1>
+  <p>Novidades</p>
+</header>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navList = document.querySelector('.nav-list');
+
+    if (mobileMenu && navList) {
+      mobileMenu.addEventListener('click', () => {
+        navList.classList.toggle('active');
+        mobileMenu.classList.toggle('toggle');
+      });
+    }
+  });
+</script>
+
+<section class="container">
+  <h1>Novidades</h1>
+ <h2>   
+ <div class="card">
+ <img src="fotos/traalhopedro33.png" alt="Site da Alura">
+
+  
+</h2>
+
+
+
+
+
+
+
+  <h2>Novidades</h2>
+  <p>De novidade no momento so estou fazendo o curso da Alura que é a maior escola online de tecnologia do Brasil, oferecendo mais de 1.500 cursos em áreas como programação, dados, design e marketing digital. Focada em aprendizado prático, utiliza formações estruturadas, fóruns ativos, projetos, desafios (challenges) e inteligência artificial (Luri) para auxiliar estudantes do iniciante ao avançado, com planos de assinatura de dois anos.Ainda não completei nem um mês de curso mas até agora estou aprendendo bem rapido e bem tranquilo.</p>
+
+
+</section>
+
+</body>
+</html>

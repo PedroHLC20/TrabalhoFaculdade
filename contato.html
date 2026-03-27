@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Contato</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="menu-toggle" id="mobile-menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <ul class="nav-list">
+    <li><a href="index.html">Início</a></li>
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="portfolio.html">Portfólio</a></li>
+    <li><a href="novidades.html">Novidades</a></li>
+    <li><a href="contato.html" class="active">Contato</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>Pedro Fernandez</h1>
+  <p>Contato</p>
+</header>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navList = document.querySelector('.nav-list');
+
+    if (mobileMenu && navList) {
+      mobileMenu.addEventListener('click', () => {
+        navList.classList.toggle('active');
+        mobileMenu.classList.toggle('toggle');
+      });
+    }
+  });
+</script>
+
+<section class="container">
+  <h1>Contato</h1>
+
+  <form action="https://formsubmit.co/pedroihig303@gmail.com" method="POST">
+    <!-- Configurações do FormSubmit -->
+    <input type="hidden" name="_subject" value="Nova mensagem do seu site!">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table"> <!-- Deixa o e-mail que você recebe mais organizado -->
+    
+    <input type="text" name="name" placeholder="Seu Nome" required>
+    <input type="email" name="email" placeholder="Seu E-mail" required>
+    <textarea name="message" placeholder="Escreva sua mensagem aqui..." required></textarea>
+    
+    <button type="submit">Enviar Mensagem</button>
+  </form>
+
+  <h2>Redes</h2>
+  <a href="https://www.instagram.com/ph.henriques_/" target="_blank">Instagram</a>
+  
+</section>
+
+</body>
+</html>

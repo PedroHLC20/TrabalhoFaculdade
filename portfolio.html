@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="menu-toggle" id="mobile-menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <ul class="nav-list">
+    <li><a href="index.html">Início</a></li>
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="portfolio.html" class="active">Portfólio</a></li>
+    <li><a href="novidades.html">Novidades</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>Pedro Fernandez</h1>
+  <p>Portfólio</p>
+</header>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navList = document.querySelector('.nav-list');
+
+    if (mobileMenu && navList) {
+      mobileMenu.addEventListener('click', () => {
+        navList.classList.toggle('active');
+        mobileMenu.classList.toggle('toggle');
+      });
+    }
+  });
+</script>
+
+<section class="container">
+  <h1>Portfólio</h1>
+
+  <div class="card">
+    <img src="fotos/trabalhopedro22.png" alt="Primeiro trabalho ''completo'' ">
+    <p></p>
+  </div>
+
+  <div class="card">
+    
+    <p>Esse foi meu primeiro trabalho praticamente completo. Normalmente, só fico brincando com códigos, tentando recriar jogos ou fazer alguma personalização legal. Admito que, para fazer a personalização deste site — no caso das cores — foi minha primeira vez trabalhando com sombreamento e detalhes específicos. Fiquei pesquisando na internet sobre isso e peguei como referência o site do Flamengo. Admito que foi legal detalhar mais do que estou acostumado, e talvez eu acabe me interessando por web development.</p>
+  </div>
+
+</section>
+
+</body>
+</html>

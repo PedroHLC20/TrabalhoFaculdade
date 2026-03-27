@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Sobre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="menu-toggle" id="mobile-menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+  <ul class="nav-list">
+    <li><a href="index.html">Início</a></li>
+    <li><a href="sobre.html" class="active">Sobre</a></li>
+    <li><a href="portfolio.html">Portfólio</a></li>
+    <li><a href="novidades.html">Novidades</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>Pedro Fernandez</h1>
+  <p>Sobre Mim</p>
+</header>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navList = document.querySelector('.nav-list');
+
+    if (mobileMenu && navList) {
+      mobileMenu.addEventListener('click', () => {
+        navList.classList.toggle('active');
+        mobileMenu.classList.toggle('toggle');
+      });
+    }
+  });
+</script>
+
+<section class="container">
+  <h1>Sobre Mim</h1>
+
+  <p>Desde pequeno, sempre fui movido pela curiosidade. Enquanto muita gente só jogava, eu queria entender como os jogos funcionavam — tanto que vivia tentando “hackear”, mexer nos arquivos, testar limites e descobrir coisas novas. Foi assim que a tecnologia deixou de ser só um interesse e virou parte de quem eu sou.Sou apaixonado pelo universo de Star Wars, não só pela história, mas pela ideia de jornada, evolução e propósito. De certa forma, me identifico com isso: estou construindo o meu próprio caminho, aprendendo, errando e evoluindo a cada passo. Fora das telas, o futebol também é uma grande paixão — principalmente o Flamengo, que eu acompanho com aquele sentimento de torcida que vem de dentro.Hoje, canalizo toda aquela curiosidade de infância nos estudos. Faço cursos na Alura e passo boa parte do tempo explorando programação, testando ideias e “brincando” de criar coisas novas. Mas no fundo, não é só brincadeira — é o começo de algo maior.Meu objetivo é me tornar um desenvolvedor JavaScript. Não apenas pela remuneração ou pelas oportunidades, mas porque é uma área ampla, dinâmica e cheia de possibilidades. E mais do que isso: quero ir além das fronteiras, trabalhar para fora do país e conquistar meu espaço no mundo da tecnologia.Ainda estou no início da jornada, mas sei exatamente onde quero chegarO que mais me fez me interessar por tecnologia foi o universo de Star Wars. Desde pequeno, eu não via aquilo só como um filme, mas como um mundo cheio de possibilidades. As naves espaciais, os droides inteligentes como o R2-D2 e o C-3PO, e até os sistemas avançados que controlavam tudo, despertaram em mim uma curiosidade enorme: “como isso funcionaria na vida real?”Os droides, principalmente, chamavam muito a minha atenção. Eles não eram só máquinas — tinham personalidade, tomavam decisões e interagiam com humanos. Isso me fez começar a pensar sobre inteligência artificial, programação e automação, mesmo sem saber exatamente o nome dessas coisas na época. Era como se aquele universo tivesse plantado uma ideia na minha cabeça: criar coisas que parecem impossíveis.As interfaces tecnológicas dos filmes, os hologramas, os sistemas de navegação das naves e até os sabres de luz representavam um futuro onde a tecnologia não é só ferramenta, mas parte da vida. Isso me motivava a explorar, testar e tentar entender o “por trás” das coisas — o que acabou me levando a mexer em jogos, fuçar sistemas e, mais tarde, começar a programar.Hoje eu vejo que aquele interesse inicial não era só fascínio por ficção. Foi o ponto de partida. Star Wars não só me entreteve — me direcionou. Foi ali que nasceu a vontade de criar, inovar e, de certa forma, trazer um pouco daquele futuro para a realidade através da tecnologia. Um grande problema é que sou muito tímido, muito mesmo. Odeio chamar atenção e odeio ser visto como alguém que quer se exibir, parece que estou tentando me amostrar kkkk. Mas, com o tempo, tenho que perder essa timidez..</p>
+<img src="fotos/ft1.jpg" width="100" height="250" alt="Eu">
+  <h2>Habilidades</h2>
+  <p>Com base na minha trajetória e nos meus interesses, desenvolvi habilidades que vão além do básico — tudo muito ligado à curiosidade e à vontade constante de aprender. Desde cedo, aprendi a explorar sistemas por conta própria, mexendo em arquivos, testando limites e tentando entender como as coisas funcionam na prática. Isso me deu uma base forte de aprendizado na prática, errando, tentando de novo e evoluindo com o tempo.Hoje, essa mesma curiosidade se transformou em uma habilidade real de estudar tecnologia de forma consistente. Tenho facilidade em aprender sozinho, buscar soluções, testar ideias e evoluir com tentativa e erro — algo essencial para quem trabalha com programação. Mesmo sendo meio lerdo para entender algumas coisas no começo, eu compenso isso com persistência: não desisto fácil e continuo até realmente aprender. Através dos cursos que faço, venho desenvolvendo conhecimentos em lógica de programação e dando meus primeiros passos no desenvolvimento com JavaScript, sempre tentando aplicar o que aprendo em projetos e experimentos próprios.Além disso, tenho uma mentalidade criativa, muito influenciada pelo universo de Star Wars, o que me faz enxergar a tecnologia não só como código, mas como ferramenta para criar coisas novas e inovadoras. Gosto de pensar “fora da caixa”, imaginar soluções diferentes e transformar ideias em algo concreto, mesmo que ainda esteja em fase de aprendizado.Também reconheço meus desafios, como a timidez, mas isso vem acompanhado de uma grande capacidade de observação e reflexão. Sou alguém que aprende muito observando, analisando e evoluindo aos poucos, sem pressa, mas com consistência.No geral, minhas principais habilidades hoje são: aprendizado autodidata, curiosidade técnica, persistência, criatividade e muita vontade de evoluir na área de tecnologia — especialmente no desenvolvimento JavaScript.</p>
+</section>
+
+</body>
+</html>
+
